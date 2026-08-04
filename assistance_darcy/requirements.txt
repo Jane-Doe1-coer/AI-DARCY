@@ -1,0 +1,7 @@
+Flask
+flask-cors
+google-genai
+edge-tts
+pyttsx3
+SpeechRecognition
+pygame
